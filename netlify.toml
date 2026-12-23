@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  base = "frontend"
+  # Install first: not every build environment has frontend/node_modules in place
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Minimum version the README requires
+  NODE_VERSION = "22.13.0"
